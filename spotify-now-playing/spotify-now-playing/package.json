@@ -1,0 +1,6 @@
+{
+  "name": "spotify-now-playing",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" }
+}
